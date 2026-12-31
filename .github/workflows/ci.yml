@@ -2,7 +2,7 @@ name: ci
 on: push
 
 env:
-  NODE_VERSION: 24.14.0
+  NODE_VERSION: 24.24.0
 
 jobs:
   test:
